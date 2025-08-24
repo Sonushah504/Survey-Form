@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1 id="title">User Feedback Survey</h1>
+  <p id="description">We value your input! Please fill out the form below.</p>
+
+  <form id="survey-form">
+    <label id="name-label" for="name">Name:</label>
+    <input id="name" type="text" placeholder="Enter your full name" required><br>
+
+    <label id="email-label" for="email">Email:</label>
+    <input id="email" type="email" placeholder="Enter your email address" required><br>
+
+    <label id="number-label" for="number">Age (18-99):</label>
+    <input id="number" type="number" min="18" max="99" placeholder="Your age"><br>
+
+    <label for="dropdown">Which option best describes you?</label>
+    <select id="dropdown">
+      <option value="">Select one</option>
+      <option value="student">Student</option>
+      <option value="professional">Professional</option>
+    </select><br>
+
+    <fieldset>
+      <legend>What is your preferred platform?</legend>
+      <input type="radio" name="platform" value="web" id="web">
+      <label for="web">Web</label>
+      <input type="radio" name="platform" value="mobile" id="mobile">
+      <label for="mobile">Mobile</label>
+    </fieldset><br>
+
+    <fieldset>
+      <legend>What topics are you interested in?</legend>
+      <input type="checkbox" value="html" id="html">
+      <label for="html">HTML</label>
+      <input type="checkbox" value="css" id="css">
+      <label for="css">CSS</label>
+      <input type="checkbox" value="javascript" id="javascript">
+      <label for="javascript">JavaScript</label>
+    </fieldset><br>
+
+    <label for="comments">Additional Comments:</label><br>
+    <textarea id="comments" rows="4" cols="50" placeholder="Leave your thoughts here..."></textarea><br>
+
+    <button type="submit" id="submit">Submit</button>
+  </form>
+
+</body>
+</html>
